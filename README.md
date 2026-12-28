@@ -1,7 +1,7 @@
 # ⬆️ PrivEscAuditor
 
-[![Download PS1](https://shields.io)](https://github.com<YOUR_NEW_USERNAME>/priv-esc-auditor/releases/latest/download/PrivEscAuditor.ps1)
-[![Download MSI](https://shields.io)](https://github.com<YOUR_NEW_USERNAME>/priv-esc-auditor/releases/latest/download/PrivEscAuditor.msi)
+[![Download PS1](https://shields.io)](https://github.com/elsyegvirre/Priv-esc-auditor/releases/download/v1.0.0/PrivEscAuditor.ps1)
+[![Download MSI](https://shields.io)](https://github.com/elsyegvirre/Priv-esc-auditor/releases/download/v1.0.0/PrivEscAuditor.msi)
 
 Windows **Local Privilege Escalation (LPE) Auditor & Auto-Remediator**. Scans installed system services in the Windows Registry for **Unquoted Service Path vulnerabilities (CWE-428)** and automatically quotes binary paths to prevent low-privileged malware from escalating to `NT AUTHORITY\SYSTEM`.
 
@@ -28,7 +28,7 @@ Services Scanned: 284 | LPE Vulnerabilities: 1 | Patched: 1
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com<YOUR_NEW_USERNAME>/priv-esc-auditor.git
+git clone https://github.com/elsyegvirre/Priv-esc-auditor/releases/download/v1.0.0/PrivEscAuditor.msi
 cd priv-esc-auditor
 
 # Run read-only LPE service audit
